@@ -1,0 +1,57 @@
+{
+    "dependencies": null,
+    "incompatibleApps": null,
+    "info": {
+        "author": [
+            {
+                "company": null,
+                "email": "ali.zemour@gmail.com",
+                "name": "Ali Zemour"
+            }
+        ],
+        "classification": {
+            "categories": [
+                "Security, Fraud & Compliance"
+            ],
+            "developmentStatus": "Production/Stable",
+            "intendedAudience": "Security, IT Operations"
+        },
+        "commonInformationModels": null,
+        "description": "What enters SAP: HTTP requests of the Internet Communication Manager and of the Web Dispatcher, and connections through SAProuter. Mapped to CIM Web and Network Traffic.",
+        "id": {
+            "group": null,
+            "name": "TA-sap_web_router_for_splunk",
+            "version": "1.0.0"
+        },
+        "license": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "privacyPolicy": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "releaseDate": null,
+        "releaseNotes": {
+            "name": "README",
+            "text": "README.txt",
+            "uri": null
+        },
+        "title": "SAP Web and Router Logs Add-on for Splunk"
+    },
+    "inputGroups": null,
+    "platformRequirements": null,
+    "schemaVersion": "2.0.0",
+    "supportedDeployments": [
+        "_standalone",
+        "_distributed",
+        "_search_head_clustering"
+    ],
+    "targetWorkloads": [
+        "_search_heads",
+        "_indexers"
+    ],
+    "tasks": null
+}
