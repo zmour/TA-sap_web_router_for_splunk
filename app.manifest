@@ -21,7 +21,7 @@
         "id": {
             "group": null,
             "name": "TA-sap_web_router_for_splunk",
-            "version": "1.0.0"
+            "version": "1.0.1"
         },
         "license": {
             "name": null,
@@ -36,7 +36,7 @@
         "releaseDate": null,
         "releaseNotes": {
             "name": "README",
-            "text": "README.txt",
+            "text": "README.md",
             "uri": null
         },
         "title": "SAP Web and Router Logs Add-on for Splunk"

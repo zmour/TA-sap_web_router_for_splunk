@@ -2,7 +2,7 @@
     "openapi": "3.0.0",
     "info": {
         "title": "TA-sap_web_router_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "SAP Web and Router Logs Add-on for Splunk",
         "contact": {
             "name": "Ali Zemour",
